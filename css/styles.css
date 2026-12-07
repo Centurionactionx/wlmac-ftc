@@ -1024,10 +1024,8 @@ a:hover { color: var(--gold-300); }
 .partner-card--meritus img { width: min(72%, 300px); }
 .partner-card--velto { background: #FFFFFF; }
 .partner-card--velto img { width: min(52%, 220px); }
-/* logo is white on transparent, so this card is dark */
-.partner-card--sable { background: var(--navy-800); }
-.partner-card--sable img { width: min(60%, 200px); }
-.partner-card--sable .partner-card__visit { color: var(--muted); }
+.partner-card--sable { background: #FFFFFF; }
+.partner-card--sable img { width: min(58%, 250px); }
 @media (max-width: 620px) {
     .partner-grid { grid-template-columns: 1fr; }
     .partner-card {
@@ -1043,7 +1041,7 @@ a:hover { color: var(--gold-300); }
     .partner-card--xk img { width: min(88%, 340px); }
     .partner-card--meritus img { width: min(78%, 280px); }
     .partner-card--velto img { width: min(56%, 200px); }
-    .partner-card--sable img { width: min(64%, 200px); }
+    .partner-card--sable img { width: min(64%, 230px); }
 }
 
 /* ------------------------------------------------------------------
